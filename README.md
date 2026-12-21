@@ -1,6 +1,6 @@
 <img src="icon.png" width="128" alt="Thursday Playground logo: a colourful pinwheel">
 
-# Thursday Playground
+# Spinneys Playground
 
 A 3D recreation of the indoor playground I went to every Thursday as a kid, rebuilt from a handful of old photos. Walk around it with friends in the browser, on a phone or a computer.
 
